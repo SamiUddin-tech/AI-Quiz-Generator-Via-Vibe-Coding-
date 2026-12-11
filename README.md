@@ -19,7 +19,7 @@ ai-quiz-generator/
 ├── requirements.txt    # Python dependencies
 ├── .env.example        # Optional environment variable template
 └── README.md           # Project documentation
-'''
+```
 
 ## Prerequisites
 - Python 3.9 or higher
@@ -55,9 +55,9 @@ pip install -r requirements.txt
 - Option 1 — Environment variable / .env file:
 - Create a .env file in the project root:
 
-'''
+```
 GROQ_API_KEY=your_groq_api_key_here
-'''
+```
 
 ## Option 2 — In the UI:
 - Leave GROQ_API_KEY unset and paste your key directly into the sidebar password field when running the app.
@@ -65,9 +65,9 @@ GROQ_API_KEY=your_groq_api_key_here
 # Usage
 1. Start the Streamlit server:
 
-'''python
+```python
 streamlit run app.py
-'''
+```
 
 2. Open the local URL shown in your terminal (typically http://localhost:8501).
 
