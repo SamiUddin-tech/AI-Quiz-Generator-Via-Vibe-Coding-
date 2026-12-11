@@ -28,14 +28,14 @@ ai-quiz-generator/
 ## Installation
 1. Clone or create the project folder:
 
-```
+```python
 mkdir ai-quiz-generator
 cd ai-quiz-generator
 ```
 
 2. Create and activate a virtual environment (recommended):
 
-```
+```python
 python -m venv .venv
 # Linux / macOS:
 source .venv/bin/activate
@@ -45,7 +45,7 @@ source .venv/bin/activate
 
 3. Install dependencies:
 
-```
+```python
 pip install -r requirements.txt
 ```
 
@@ -61,7 +61,7 @@ GROQ_API_KEY=your_groq_api_key_here
 # Usage
 1. Start the Streamlit server:
 
-'''
+'''python
 streamlit run app.py
 '''
 
