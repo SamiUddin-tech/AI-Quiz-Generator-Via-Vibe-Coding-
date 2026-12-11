@@ -21,9 +21,9 @@ with st.sidebar:
     model = st.selectbox(
         "Free-Tier Model",
         options=[
+            "openai/gpt-oss-20b",
             "llama-3.1-8b-instant",
             "llama-3.3-70b-versatile",
-            "openai/gpt-oss-20b",
         ],
         index=0,
     )
