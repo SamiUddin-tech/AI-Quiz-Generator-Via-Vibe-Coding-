@@ -52,7 +52,7 @@ pip install -r requirements.txt
 ```
 
 # Configuration
-- Option 1 — Environment variable / .env file:
+## Option 1 — Environment variable / .env file:
 - Create a .env file in the project root:
 
 ```
