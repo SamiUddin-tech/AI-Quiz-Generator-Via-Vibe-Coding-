@@ -36,6 +36,7 @@ cd ai-quiz-generator
 
 2. Create and activate a virtual environment (recommended):
 
+
 ```python
 python -m venv .venv
 # Linux / macOS:
@@ -53,9 +54,11 @@ pip install -r requirements.txt
 # Configuration
 - Option 1 — Environment variable / .env file:
 - Create a .env file in the project root:
+
 '''
 GROQ_API_KEY=your_groq_api_key_here
 '''
+
 ## Option 2 — In the UI:
 - Leave GROQ_API_KEY unset and paste your key directly into the sidebar password field when running the app.
 
