@@ -27,12 +27,14 @@ ai-quiz-generator/
 
 ## Installation
 1. Clone or create the project folder:
+
 ```
 mkdir ai-quiz-generator
 cd ai-quiz-generator
 ```
 
 2. Create and activate a virtual environment (recommended):
+
 ```
 python -m venv .venv
 # Linux / macOS:
