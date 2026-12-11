@@ -19,3 +19,61 @@ ai-quiz-generator/
 ├── requirements.txt    # Python dependencies
 ├── .env.example        # Optional environment variable template
 └── README.md           # Project documentation
+
+## Prerequisites
+- Python 3.9 or higher
+
+- A free Groq API key from console.groq.com
+
+## Installation
+1. Clone or create the project folder:
+```
+mkdir ai-quiz-generator
+cd ai-quiz-generator
+```
+
+2. Create and activate a virtual environment (recommended):
+```
+python -m venv .venv
+# Linux / macOS:
+source .venv/bin/activate
+# Windows:
+.venv\Scripts\activate
+```
+3. Install dependencies:
+```
+pip install -r requirements.txt
+```
+
+# Configuration
+- Option 1 — Environment variable / .env file:
+- Create a .env file in the project root:
+'''
+GROQ_API_KEY=your_groq_api_key_here
+'''
+## Option 2 — In the UI:
+- Leave GROQ_API_KEY unset and paste your key directly into the sidebar password field when running the app.
+
+# Usage
+1. Start the Streamlit server:
+
+'''
+streamlit run app.py
+'''
+
+2. Open the local URL shown in your terminal (typically http://localhost:8501).
+
+3. Select a model, difficulty, and number of questions in the sidebar.
+
+4. Type a topic (e.g., Python decorators, World War II, SQL joins) and click Generate Quiz.
+
+5. Select your answers and click Submit Quiz to view your score and explanations.
+
+# Troubleshooting
+- Rate limit or model errors: Free-tier quotas and supported model IDs on Groq can change over time. Check active models and rate limits in your Groq Console.
+- JSON parsing errors: If a model occasionally produces malformed output, retry generation or switch to llama-3.3-70b-versatile in the sidebar.
+
+
+
+
+
