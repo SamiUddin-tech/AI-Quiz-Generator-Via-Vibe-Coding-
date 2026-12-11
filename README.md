@@ -19,6 +19,7 @@ ai-quiz-generator/
 ├── requirements.txt    # Python dependencies
 ├── .env.example        # Optional environment variable template
 └── README.md           # Project documentation
+'''
 
 ## Prerequisites
 - Python 3.9 or higher
